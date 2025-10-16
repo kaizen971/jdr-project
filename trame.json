@@ -1,0 +1,75 @@
+{
+  "title": "Le roi des démons",
+  "synopsis": "Jordan, un rôdeur rusé aux talents de traqueur exceptionnels, découvre que son village natal a été maudit par Malachar, un ancien héros devenu le Roi des Démons. Les habitants se transforment lentement en créatures démoniaques. Jordan doit traquer Malachar à travers les Terres Corrompues, découvrir le secret de sa chute, et faire un choix impossible : tuer son propre frère aîné disparu depuis des années, qui n'est autre que Malachar lui-même, ou trouver un moyen de briser la malédiction au risque de libérer une force démoniaque encore plus destructrice.",
+  "theme": "Rédemption et Sacrifice - Le prix de sauver ceux qu'on aime",
+  "antagonist": {
+    "name": "Malachar le Déchu",
+    "description": "Autrefois un paladin rayonnant aux cheveux dorés, Malachar est maintenant une figure corrompue : peau grisâtre craquelée laissant voir une lueur rouge infernale, cornes recourbées, et yeux brûlants de douleur et de rage. Il porte encore son armure sacrée, maintenant noircie et tordue. Sous la monstruosité, des traces de l'homme qu'il était subsistent.",
+    "motivation": "Malachar a fait un pacte avec l'entité démoniaque Vorgath pour sauver son village d'une épidémie mortelle il y a 10 ans. Le prix : son âme et celle de tous les villageois, mais différé dans le temps. Maintenant que Vorgath réclame son dû, Malachar tente désespérément de nourrir le démon avec d'autres âmes pour épargner son village originel, créant ainsi un cycle de destruction qu'il ne peut plus arrêter."
+  },
+  "endGoal": "Briser la malédiction qui consume le village et affronter Malachar, en choisissant entre la justice (le tuer et condamner les villageois), la rédemption (l'aider à se libérer de Vorgath au prix d'un grand sacrifice), ou un chemin risqué qui pourrait sauver tout le monde mais libérer Vorgath dans le monde.",
+  "keyEvents": [
+    "Jordan découvre la marque démoniaque sur son propre bras - il fait partie des maudits et n'a que quelques semaines avant la transformation complète",
+    "Première confrontation avec des cultistes : Jordan capture un prêtre corrompu qui révèle que le Roi des Démons cherche à sauver quelqu'un, pas à détruire",
+    "Jordan trouve le journal de Malachar et reconnaît l'écriture de son frère disparu - révélation déchirante de l'identité de l'antagoniste",
+    "Rencontre avec Malachar qui supplie Jordan de le tuer avant que Vorgath ne prenne le contrôle total, mais révèle qu'un rituel alternatif existe dans les Ruines Oubliées",
+    "Confrontation finale dans le Temple de Vorgath : Jordan doit choisir entre trois rituels différents, chacun avec un prix terrible"
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "Les Ombres sur Cendrelac",
+      "description": "Jordan retourne dans son village natal de Cendrelac après avoir reçu un message urgent de la maire. Il découvre que les habitants manifestent des comportements étranges : violence soudaine, yeux qui luisent la nuit, et disparitions mystérieuses. Un enfant attaque Jordan avec une force surhumaine avant de s'effondrer, révélant des marques démoniaques.",
+      "plotGoal": "Établir le mystère, découvrir la malédiction, et réaliser que Jordan lui-même est marqué. Il doit traquer les premiers indices menant au responsable dans la Forêt des Lamentations."
+    },
+    {
+      "number": 2,
+      "title": "La Piste du Déchu",
+      "description": "Utilisant ses talents de pisteur, Jordan suit les traces d'énergie démoniaque à travers les Terres Corrompues. Il affronte des créatures démoniaques, infiltre un culte, et découvre des sanctuaires abandonnés racontant l'histoire d'un héros tombé. Chaque indice pointe vers une vérité douloureuse que Jordan refuse d'accepter.",
+      "plotGoal": "Jordan doit accepter que son frère est devenu le Roi des Démons et comprendre pourquoi. Il apprend l'existence de Vorgath et du pacte, et découvre qu'il existe peut-être une alternative au meurtre de Malachar."
+    },
+    {
+      "number": 3,
+      "title": "Le Prix de la Rédemption",
+      "description": "Jordan atteint le Temple de Vorgath, un lieu où la réalité elle-même est corrompue. Malachar l'attend, déchiré entre l'espoir de voir son frère et la terreur de ce qu'il est devenu. Vorgath se manifeste, se délectant du drame familial. Jordan doit naviguer un combat émotionnel et physique, puis choisir entre trois rituels : le Rituel de Justice (tuer Malachar, sauver le village, mais Jordan garde la marque), le Rituel du Sacrifice (Jordan et Malachar meurent ensemble, détruisant Vorgath mais laissant le village vulnérable), ou le Rituel de Rébellion (tenter de piéger Vorgath dans l'un des deux frères, nécessitant une volonté de fer et risquant de libérer le démon).",
+      "plotGoal": "Résoudre le conflit central par un choix moral impossible qui définira le personnage de Jordan et déterminera le destin de tous. Vaincre ou contenir Vorgath, sauver ce qui peut l'être, et vivre avec les conséquences."
+    }
+  ],
+  "characterDevelopment": {
+    "Jordan": {
+      "startingPoint": "Rôdeur solitaire et rusé qui compte sur ses compétences et sa méfiance naturelle pour survivre",
+      "challenges": [
+        "Doit apprendre à faire confiance à nouveau face à une situation qui dépasse ses capacités individuelles",
+        "Confronté au choix entre la survie personnelle et le sacrifice pour les autres",
+        "Doit décider si son frère mérite la rédemption ou la justice"
+      ],
+      "potentialGrowth": "Devient un leader reluctant qui comprend que la ruse seule ne suffit pas - la compassion et le sacrifice sont parfois les seules voies. Peut développer une connexion avec les forces démoniaques qu'il combat, ouvrant de nouvelles capacités (sous-classe de rôdeur corrompue ou purifiée selon ses choix)."
+    }
+  },
+  "moralDilemmas": [
+    "Sacrifier des villageois déjà transformés pour gagner du temps, ou les épargner au risque qu'ils répandent la corruption ?",
+    "Faire confiance aux informations d'un cultiste repenti qui offre de l'aide en échange de sa liberté ?",
+    "Tuer Malachar immédiatement pour arrêter la propagation, ou risquer tout pour trouver une rédemption possible ?",
+    "Accepter une partie de la corruption de Vorgath pour gagner le pouvoir nécessaire de le combattre ?"
+  ],
+  "twists": [
+    "Le Roi des Démons est le frère de Jordan",
+    "Jordan lui-même est maudit et a un temps limité",
+    "Malachar ne veut pas faire le mal - il est piégé par un pacte qu'il a fait pour sauver des vies",
+    "La maire du village qui a envoyé chercher Jordan est secrètement une servante de Vorgath, orchestrant les événements pour forcer le sacrifice de deux âmes de héros (les frères)",
+    "Le rituel 'sûr' proposé par un allié mystérieux est en fait le plan de Vorgath pour s'incarner physiquement"
+  ],
+  "rewards": {
+    "narrative": [
+      "Sauvetage du village et reconnaissance en tant que héros",
+      "Rédemption possible de Malachar selon les choix",
+      "Résolution du mystère de la disparition du frère"
+    ],
+    "mechanical": [
+      "Arc légendaire 'Serment Brisé' qui inflige des dégâts supplémentaires aux créatures démoniaques",
+      "Cape des Ombres Corrompues donnant résistance aux dégâts nécrotiques et avantage en Discrétion",
+      "Montée au niveau 3-4 selon la progression",
+      "Accès potentiel à une sous-classe unique 'Chasseur Maudit' si Jordan embrasse partiellement la corruption"
+    ]
+  }
+}

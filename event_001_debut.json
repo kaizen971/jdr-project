@@ -1,0 +1,339 @@
+{
+  "eventId": "event_001_cendrelac_introduction",
+  "title": "Le Message de Cendrelac",
+  "description": "Jordan arrive aux abords de Cendrelac, son village natal qu'il n'a pas revu depuis des mois. Le soleil couchant projette des ombres étranges sur les toits, et une fumée noire s'élève de la place centrale. Le message urgent de la maire, Dame Elara, était simple mais troublant : 'Reviens immédiatement. Le village a besoin de toi. Quelque chose de terrible se prépare.' En approchant de la porte principale, Jordan remarque que les gardes habituels ne sont pas à leur poste. Un silence anormal pèse sur les rues. Soudain, un cri perçant déchire la nuit, suivi d'un grondement inhumain.",
+  "type": "exploration",
+  "chapter": 1,
+  "priority": "main",
+  "linkedToPlot": {
+    "plotPoint": "Découverte de la malédiction sur Cendrelac",
+    "keyEvent": "Jordan découvre la marque démoniaque sur son propre bras"
+  },
+  "multiplayerContext": "Jordan agit seul pour ce premier événement, établissant le mystère central de l'aventure.",
+  "choices": [
+    {
+      "id": "choice_1_investigation_discretion",
+      "text": "Se faufiler discrètement dans le village",
+      "description": "Utiliser tes talents de rôdeur pour observer la situation sans te faire remarquer. Escalader les toits, rester dans les ombres, et évaluer la menace avant d'agir.",
+      "recommendedFor": "Rôdeur",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 12,
+      "rollStat": "dexterité",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan se glisse silencieusement le long des murs, grimpant sur les toits avec l'agilité d'un chat. Depuis sa position élevée, il observe la place centrale : des villageois se déplacent de manière saccadée, leurs yeux luisant d'une étrange lueur rouge. Dame Elara est encerclée par trois habitants transformés, essayant de les raisonner. Jordan repère aussi un enfant terrorisé caché derrière la fontaine. Il a l'avantage de la surprise et peut choisir son moment pour intervenir.",
+          "rewards": {
+            "experience": 50,
+            "gold": 0,
+            "silver": 2,
+            "copper": 0,
+            "items": []
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "approche_discrete",
+              "avantage_surprise",
+              "enfant_repere"
+            ]
+          }
+        },
+        "failure": {
+          "narrative": "Jordan tente de grimper sur un toit, mais une tuile se détache sous son poids, s'écrasant bruyamment sur le sol pavé. Immédiatement, plusieurs silhouettes se tournent vers lui, leurs yeux brillant dans l'obscurité. Des grognements inhumains résonnent. Jordan n'a plus le choix : il doit affronter les villageois corrompus en combat direct.",
+          "consequences": {
+            "healthChange": -5,
+            "storyFlags": [
+              "repere_par_corrompus",
+              "combat_inevitable"
+            ]
+          }
+        },
+        "critical": {
+          "narrative": "Jordan se fond dans les ombres avec une maîtrise parfaite, devenant pratiquement invisible. Depuis les toits, il observe tout : les villageois corrompus, Dame Elara en danger, l'enfant caché, mais aussi quelque chose d'important - des traces de griffures démoniaques menant vers la Forêt des Lamentations. Il remarque également un symbole étrange gravé sur le clocher de l'église, pulsant d'une faible lueur rouge. Jordan a non seulement l'avantage tactique, mais aussi une piste claire vers la source du mal.",
+          "rewards": {
+            "experience": 100,
+            "gold": 0,
+            "silver": 5,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Pierre de Vision Nocturne",
+                "type": "consumable",
+                "rarity": "rare",
+                "description": "Une pierre précieuse trouvée sur le clocher qui améliore la vision dans l'obscurité pendant 1 heure.",
+                "effect": "Avantage sur tous les jets de Perception dans l'obscurité"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "approche_discrete",
+              "avantage_surprise",
+              "enfant_repere",
+              "piste_foret_decouverte",
+              "symbole_demoniaque_identifie"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "choice_2_intervention_directe",
+      "text": "Intervenir immédiatement pour sauver la maire",
+      "description": "Foncer directement vers la place centrale pour secourir Dame Elara. L'action rapide et décisive pourrait sauver des vies, mais t'expose au danger.",
+      "recommendedFor": "Guerrier",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 14,
+      "rollStat": "force",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan bondit dans la mêlée, son arc déjà bandé. Une flèche siffle et frappe l'un des villageois corrompus à l'épaule, le faisant reculer. 'Dame Elara, à couvert !' crie Jordan. La maire profite de la diversion pour se réfugier vers l'auberge. Jordan se retrouve face à trois villageois aux yeux rouges, leurs mains se transformant en griffes. Le combat est inévitable, mais la maire est sauve.",
+          "rewards": {
+            "experience": 60,
+            "gold": 0,
+            "silver": 3,
+            "copper": 0,
+            "items": []
+          },
+          "consequences": {
+            "healthChange": -10,
+            "storyFlags": [
+              "maire_sauvee",
+              "herosme_reconnu",
+              "combat_villageois_corrompus"
+            ]
+          }
+        },
+        "failure": {
+          "narrative": "Jordan se précipite vers la place, mais trébuche sur un tonneau renversé. L'un des villageois corrompus se jette sur lui, ses griffes déchirant son bras. Jordan sent une brûlure atroce se répandre dans sa chair. Il parvient à repousser l'attaquant, mais tombe à genoux, haletant. Dame Elara crie : 'Non ! Pas toi aussi !' En regardant son bras, Jordan voit avec horreur une marque sombre se former sur sa peau - le signe de la corruption.",
+          "consequences": {
+            "healthChange": -15,
+            "currencyLoss": {
+              "gold": 0,
+              "silver": 0,
+              "copper": 0
+            },
+            "storyFlags": [
+              "jordan_marque_demoniaque",
+              "corruption_commencee",
+              "temps_limite_actif"
+            ]
+          }
+        },
+        "critical": {
+          "narrative": "Jordan surgit comme une tempête. En quelques mouvements fluides, il tire trois flèches simultanément - un exploit qu'il ne savait même pas pouvoir accomplir. Les flèches frappent les villageois corrompus aux jambes, les neutralisant sans les tuer. Dame Elara est sauve, l'enfant sort de sa cachette et court vers Jordan. 'Tu es notre sauveur !' s'exclame la maire. Mais alors que Jordan aide les blessés, il remarque quelque chose d'étrange sur son bras - une faible marque sombre qui pulse doucement. Il est déjà touché, mais la découverte précoce pourrait lui donner plus de temps.",
+          "rewards": {
+            "experience": 120,
+            "gold": 2,
+            "silver": 0,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Flèches Argentées (x5)",
+                "type": "ammunition",
+                "rarity": "uncommon",
+                "description": "Offertes par Dame Elara, ces flèches ont été bénies et infligent des dégâts supplémentaires aux créatures démoniaques.",
+                "effect": "+1d4 dégâts radiants contre les démons"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": -5,
+            "storyFlags": [
+              "maire_sauvee",
+              "enfant_sauve",
+              "herosme_legendaire",
+              "jordan_marque_demoniaque",
+              "corruption_detectee_tot"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "choice_3_sauver_enfant",
+      "text": "Sauver l'enfant caché près de la fontaine",
+      "description": "Tu aperçois un enfant terrifié caché derrière la fontaine. Utiliser ta ruse pour créer une diversion et sauver l'innocent avant d'affronter la situation principale.",
+      "recommendedFor": "Rôdeur",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 11,
+      "rollStat": "sagesse",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan évalue rapidement la situation. Il ramasse une pierre et la lance de l'autre côté de la place, créant un bruit qui attire l'attention des créatures. Profitant de ce moment, il se glisse jusqu'à l'enfant. 'Viens avec moi, reste silencieux,' murmure-t-il. Ensemble, ils se faufilent vers l'auberge. L'enfant, une fois en sécurité, sanglote : 'Ma mère... ses yeux sont devenus rouges... elle n'est plus elle-même.' Jordan obtient des informations précieuses sur la progression de la corruption.",
+          "rewards": {
+            "experience": 45,
+            "gold": 0,
+            "silver": 0,
+            "copper": 25,
+            "items": []
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "enfant_sauve",
+              "informations_corruption",
+              "compassion_demontree"
+            ]
+          }
+        },
+        "failure": {
+          "narrative": "Jordan tente de créer une diversion, mais sa pierre frappe accidentellement la fontaine avec un bruit métallique assourdissant. Toutes les créatures se tournent vers lui ET l'enfant. Jordan doit se battre tout en protégeant le jeune garçon. Il parvient à le mettre en sécurité, mais reçoit plusieurs griffures dans le processus. L'une d'elles brûle étrangement...",
+          "consequences": {
+            "healthChange": -12,
+            "storyFlags": [
+              "enfant_sauve",
+              "jordan_blesse",
+              "possible_infection"
+            ]
+          }
+        },
+        "critical": {
+          "narrative": "Jordan agit avec une précision chirurgicale. Il utilise son environnement parfaitement : lance une pierre qui renverse une pile de caisses, créant un obstacle entre les créatures et lui. Il sauve l'enfant et le confie à Dame Elara qui surgit de l'auberge. L'enfant lui donne un collier : 'Mon grand frère me l'a donné avant de disparir il y a des années. Il disait que ça portait chance.' Jordan examine le collier et réalise avec un choc que c'est un symbole qu'il connaît - celui que portait son frère Malachar.",
+          "rewards": {
+            "experience": 90,
+            "gold": 0,
+            "silver": 2,
+            "copper": 50,
+            "items": [
+              {
+                "name": "Collier de Protection",
+                "type": "accessory",
+                "rarity": "rare",
+                "description": "Un collier ancien portant le symbole d'un paladin. Il semble résister à l'énergie démoniaque.",
+                "effect": "Résistance aux dégâts nécrotiques, ralentit la progression de la corruption"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "enfant_sauve",
+              "collier_malachar_trouve",
+              "premier_indice_frere",
+              "compassion_demontree"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "choice_4_chercher_information",
+      "text": "Explorer rapidement les environs pour comprendre la situation",
+      "description": "Avant d'agir, prendre le temps de rassembler des informations. Fouiller quelques maisons, lire des notes abandonnées, traquer les signes de ce qui s'est passé.",
+      "recommendedFor": "Rôdeur",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 13,
+      "rollStat": "intelligence",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan décide de comprendre avant d'agir. Il se glisse dans plusieurs maisons abandonnées, trouve des journaux intimes parlant de 'cauchemars rouges' et 'voix dans la forêt'. Sur une table, un message griffonné à la hâte : 'Ça a commencé il y a deux semaines. Les enfants en premier. Puis les adultes. Leurs yeux... Il vient de l'ouest, de la vieille forêt.' Jordan entend soudain un bruit derrière lui - Dame Elara apparaît, tenant une lanterne. 'Jordan, Dieu merci. J'ai tant à te dire...'",
+          "rewards": {
+            "experience": 55,
+            "gold": 0,
+            "silver": 1,
+            "copper": 30,
+            "items": [
+              {
+                "name": "Journal d'un Villageois",
+                "type": "quest_item",
+                "rarity": "common",
+                "description": "Notes détaillées sur la progression de la corruption à Cendrelac",
+                "effect": "Fournit des indices sur la malédiction"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "informations_rassemblees",
+              "origine_foret_connue",
+              "rencontre_maire_paisible"
+            ]
+          }
+        },
+        "failure": {
+          "narrative": "Jordan fouille rapidement plusieurs maisons, mais dans sa hâte, il renverse une étagère qui s'effondre avec fracas. Des cris inhumains répondent. Il n'a trouvé que quelques notes éparses avant d'être forcé de fuir vers les toits. Il a perdu un temps précieux et alerté les créatures de sa présence, tout en n'obtenant qu'un minimum d'informations.",
+          "consequences": {
+            "healthChange": -3,
+            "storyFlags": [
+              "recherche_incomplete",
+              "alerte_donnee"
+            ]
+          }
+        },
+        "critical": {
+          "narrative": "Jordan démontre des talents d'investigation exceptionnels. Il trouve non seulement les journaux des villageois, mais aussi une carte cachée sous un plancher indiquant un sanctuaire secret dans la Forêt des Lamentations. Plus troublant encore, il découvre un vieil portrait de famille dans la maison de Dame Elara : deux jeunes garçons souriants. L'un d'eux est Jordan enfant. L'autre, plus âgé, porte une armure de paladin et un sourire bienveillant - son frère Malachar. Au dos, une inscription : 'À mon petit frère. Je reviendrai toujours pour toi.' Jordan sent sa gorge se serrer.",
+          "rewards": {
+            "experience": 110,
+            "gold": 1,
+            "silver": 5,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Carte du Sanctuaire Caché",
+                "type": "quest_item",
+                "rarity": "rare",
+                "description": "Une carte ancienne montrant un sanctuaire secret dans la Forêt des Lamentations",
+                "effect": "Permet de trouver le sanctuaire plus facilement"
+              },
+              {
+                "name": "Portrait de Famille",
+                "type": "quest_item",
+                "rarity": "uncommon",
+                "description": "Un portrait de Jordan et Malachar enfants",
+                "effect": "Premier indice sur le lien avec l'antagoniste"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "informations_completes",
+              "carte_sanctuaire_obtenue",
+              "photo_malachar_trouvee",
+              "lien_fraternel_rappele"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "atmosphere": {
+    "mood": "tension_mysterieuse",
+    "lighting": "crepusculaire_ombres_menacantes",
+    "sounds": [
+      "Cris lointains",
+      "Grondements inhumains",
+      "Silence anormal",
+      "Vent lugubre"
+    ],
+    "smells": [
+      "Fumée acre",
+      "Odeur de soufre",
+      "Sang"
+    ]
+  },
+  "gmNotes": {
+    "importantPoints": [
+      "Cet événement introduit le mystère central : la corruption de Cendrelac",
+      "Jordan doit découvrir ou suspecter sa propre infection",
+      "Établir l'ambiance sombre et les enjeux personnels",
+      "Introduire Dame Elara comme alliée potentielle",
+      "Laisser des indices subtils sur Malachar"
+    ],
+    "nextEventHints": "Après cet événement, Jordan devra parler avec Dame Elara pour comprendre l'ampleur de la malédiction et découvrir qu'il est lui-même marqué.",
+    "flexibilityNotes": "Selon les choix de Jordan, il peut découvrir plus ou moins d'informations. Tous les chemins mènent à la révélation de sa propre corruption, mais le timing varie."
+  },
+  "generatedDate": "2025-10-16",
+  "active": true
+}

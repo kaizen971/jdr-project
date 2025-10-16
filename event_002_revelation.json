@@ -1,0 +1,444 @@
+{
+  "eventId": "event_002_revelation_marque",
+  "title": "La Marque du Damné",
+  "description": "Depuis les toits, Jordan observe la scène horrifiante : Dame Elara encerclée, l'enfant terrifié, les villageois corrompus aux yeux rouges. Il a l'avantage de la surprise. Mais quelque chose ne va pas. Son bras gauche le démange terriblement depuis qu'il est entré dans le village. En baissant les yeux, il aperçoit avec horreur une marque sombre qui pulse doucement sous sa peau - des veines noires qui se propagent lentement comme des racines maléfiques. La même marque qu'il a vue sur les villageois corrompus. 'Non... pas moi...' murmure-t-il. Dame Elara lève soudain les yeux vers lui, comme si elle sentait sa présence. 'Jordan ! Descends vite, je peux t'aider ! Mais nous n'avons pas beaucoup de temps !'",
+  "type": "social",
+  "chapter": 1,
+  "priority": "main",
+  "linkedToPlot": {
+    "plotPoint": "Jordan découvre qu'il est infecté par la malédiction",
+    "keyEvent": "Jordan découvre la marque démoniaque sur son propre bras - il fait partie des maudits et n'a que quelques semaines avant la transformation complète"
+  },
+  "previousEventResolution": {
+    "eventId": "event_001_cendrelac_introduction",
+    "choiceMade": "choice_1_investigation_discretion",
+    "outcome": "success",
+    "rollResult": 15,
+    "narrativeResult": "Jordan se glisse silencieusement le long des murs, grimpant sur les toits avec l'agilité d'un chat. Depuis sa position élevée, il observe la place centrale : des villageois se déplacent de manière saccadée, leurs yeux luisant d'une étrange lueur rouge. Dame Elara est encerclée par trois habitants transformés, essayant de les raisonner. Jordan repère aussi un enfant terrorisé caché derrière la fontaine. Il a l'avantage de la surprise et peut choisir son moment pour intervenir.",
+    "rewardsObtained": {
+      "experience": 50,
+      "gold": 0,
+      "silver": 2,
+      "copper": 0
+    },
+    "flagsActivated": [
+      "approche_discrete",
+      "avantage_surprise",
+      "enfant_repere"
+    ]
+  },
+  "playerStatus": {
+    "name": "Jordan",
+    "level": 2,
+    "experience": 50,
+    "health": {
+      "current": 20,
+      "max": 20
+    },
+    "corruption": {
+      "level": 1,
+      "description": "Marque démoniaque détectée",
+      "timeRemaining": "3-4 semaines avant transformation complète"
+    },
+    "currency": {
+      "gold": 0,
+      "silver": 2,
+      "copper": 0
+    }
+  },
+  "multiplayerContext": "Jordan doit prendre une décision cruciale : faire confiance à Dame Elara, agir seul, ou chercher une autre solution.",
+  "choices": [
+    {
+      "id": "choice_1_faire_confiance_elara",
+      "text": "Descendre et faire confiance à Dame Elara",
+      "description": "Dame Elara semble connaître quelque chose sur la malédiction. Elle dit pouvoir aider. C'est risqué de s'exposer, mais tu as besoin de réponses rapidement.",
+      "recommendedFor": "Tous",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 10,
+      "rollStat": "charisme",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan saute des toits et atterrit près de Dame Elara. Elle pose immédiatement sa main sur son bras marqué, murmurant une incantation. Une lumière dorée émane de sa paume, ralentissant la progression des veines noires. 'Je ne peux que ralentir la corruption, pas l'arrêter,' explique-t-elle, haletante. 'Tu as été marqué dès que tu es entré dans le village. Nous le sommes tous. Mais toi... ta volonté est forte. Tu as peut-être trois semaines avant la transformation complète.' Elle sort un flacon de sa poche. 'Bois ceci chaque soir. Ça te donnera du temps. Mais pour briser la malédiction, tu dois trouver sa source : la Forêt des Lamentations. Un démon roi s'y cache.' Elle hésite, puis ajoute dans un murmure : 'Jordan... je crois que c'est... ton frère.'",
+          "rewards": {
+            "experience": 75,
+            "gold": 0,
+            "silver": 0,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Élixir de Résistance (x7)",
+                "type": "consumable",
+                "rarity": "rare",
+                "description": "Un élixir créé par Dame Elara qui ralentit la corruption démoniaque.",
+                "effect": "Ralentit la corruption de 1 jour par dose. Doit être bu chaque soir."
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 5,
+            "storyFlags": [
+              "elara_alliee",
+              "corruption_ralentie",
+              "temps_limite_28_jours",
+              "destination_foret_confirmee",
+              "suspicion_frere_malachar"
+            ],
+            "corruption": {
+              "progression": "ralentie",
+              "daysRemaining": 28
+            }
+          }
+        },
+        "failure": {
+          "narrative": "Jordan descend vers Dame Elara, mais son approche n'est pas assez convaincante. Les villageois corrompus se jettent sur eux avant qu'elle ne puisse agir. Dans la mêlée, Jordan est griffé à nouveau. Dame Elara parvient à les repousser avec une prière sacrée, mais c'est trop tard - la corruption s'est accélérée. 'Jordan, ton bras...!' Les veines noires ont progressé jusqu'à ton épaule. Dame Elara te donne un élixir, mais son visage est sombre. 'Tu as moins de temps que je ne pensais. Deux semaines, peut-être moins.'",
+          "consequences": {
+            "healthChange": -8,
+            "storyFlags": [
+              "elara_alliee",
+              "corruption_acceleree",
+              "temps_limite_14_jours",
+              "urgence_maximale"
+            ],
+            "corruption": {
+              "progression": "accélérée",
+              "daysRemaining": 14
+            }
+          }
+        },
+        "critical": {
+          "narrative": "Jordan bondit avec grâce et atterrit aux côtés de Dame Elara. Sa confiance totale en elle crée un lien magique instantané. Quand elle pose sa main sur son bras, une explosion de lumière dorée repousse les créatures corrompues. La marque de Jordan s'estompe partiellement - pas complètement, mais significativement. 'Incroyable,' murmure Dame Elara. 'Ta volonté est exceptionnelle. La corruption lutte, mais tu es plus fort.' Elle te tend non seulement des élixirs, mais aussi un pendentif ancien. 'Ceci appartenait à ton frère Malachar. Il me l'a confié avant de partir il y a dix ans. Il disait : Si quelque chose m'arrive, donne-le à Jordan. Il saura quoi faire.' Le pendentif pulse d'une lumière douce, créant une barrière protectrice. Dame Elara révèle alors la vérité : 'Malachar est devenu le Roi des Démons, mais pas volontairement. Il a fait un pacte pour nous sauver d'une peste. Le démon Vorgath l'a trompé. Ton frère se bat encore, Jordan. Tu dois le sauver... ou l'arrêter.'",
+          "rewards": {
+            "experience": 150,
+            "gold": 2,
+            "silver": 5,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Élixir de Résistance (x14)",
+                "type": "consumable",
+                "rarity": "rare",
+                "description": "Version améliorée de l'élixir grâce à la résonance avec Jordan.",
+                "effect": "Ralentit la corruption de 2 jours par dose"
+              },
+              {
+                "name": "Pendentif de Malachar",
+                "type": "accessory",
+                "rarity": "legendary",
+                "description": "Le pendentif sacré de ton frère. Il contient encore une trace de son ancienne pureté.",
+                "effect": "+2 à tous les jets de sauvegarde contre effets démoniaques. Résistance à la corruption."
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 10,
+            "storyFlags": [
+              "elara_alliee_forte",
+              "corruption_fortement_ralentie",
+              "temps_limite_35_jours",
+              "verite_malachar_revelee",
+              "pendentif_obtenu",
+              "mission_sauver_ou_tuer_frere"
+            ],
+            "corruption": {
+              "progression": "très ralentie",
+              "daysRemaining": 35
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "choice_2_agir_seul_immediat",
+      "text": "Ignorer Elara et sauver l'enfant immédiatement",
+      "description": "Pas le temps d'écouter. Un enfant est en danger. Tu dois le sauver maintenant, puis tu t'occuperas de ta marque. Les actions avant les mots.",
+      "recommendedFor": "Rôdeur",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 13,
+      "rollStat": "dexterité",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan ignore Dame Elara et fonce vers l'enfant. Avec une agilité impressionnante, il lance une corde, se balance depuis le toit, attrape l'enfant au vol et atterrit près de l'auberge. L'enfant est sauf. Dame Elara arrive en courant, à la fois impressionnée et frustrée. 'Tu es fou ! Mais... courageux.' Elle examine rapidement le bras de Jordan. 'La marque progresse. Tu n'as pas beaucoup de temps. Viens, nous devons parler à l'intérieur.' L'enfant sauvé s'accroche à Jordan : 'Merci, monsieur. Ma mère... elle est là-bas... peux-tu la sauver aussi ?'",
+          "rewards": {
+            "experience": 65,
+            "gold": 0,
+            "silver": 1,
+            "copper": 50,
+            "items": []
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "enfant_sauve_priorite",
+              "herosme_impulsif",
+              "elara_impressionnee",
+              "dilemme_sauver_mere"
+            ],
+            "corruption": {
+              "progression": "normale",
+              "daysRemaining": 21
+            }
+          }
+        },
+        "failure": {
+          "narrative": "Jordan saute du toit pour sauver l'enfant, mais calcule mal sa trajectoire. Il atterrit lourdement, se tordant la cheville. L'enfant crie, attirant l'attention des corrompus. Jordan doit combattre en position désavantageuse tout en protégeant le petit. Il reçoit plusieurs coups, et la marque sur son bras pulse violemment, s'étendant rapidement. Dame Elara intervient finalement avec une barrière magique, mais le mal est fait. 'Jordan, ta corruption s'accélère ! Nous devons agir vite !'",
+          "consequences": {
+            "healthChange": -12,
+            "storyFlags": [
+              "enfant_sauve_difficilement",
+              "blessure_cheville",
+              "corruption_acceleree",
+              "temps_limite_critique"
+            ],
+            "corruption": {
+              "progression": "accélérée",
+              "daysRemaining": 14
+            }
+          }
+        },
+        "critical": {
+          "narrative": "Jordan exécute une manœuvre parfaite. Il descend en rappel, attrape l'enfant d'une main, lance un couteau qui coupe une corde tenant une pile de tonneaux - qui s'écroulent entre lui et les corrompus, créant une barrière. Tout cela en trois secondes. L'enfant est sauf, Jordan n'a pas une égratignure, et même Dame Elara reste bouche bée. 'Par tous les dieux... qui t'a entraîné ?' L'enfant, reconnaissant, donne à Jordan un petit sac : 'Mon père m'a dit de garder ça en sécurité. C'est pour le héros qui me sauverait.' À l'intérieur : une clé ornée d'un symbole démoniaque. Dame Elara pâlit : 'C'est... c'est la Clé du Sanctuaire Interdit. Avec ça, tu peux accéder au cœur de la Forêt des Lamentations. Jordan... cette clé pourrait te mener directement à la source de la malédiction... et à ton frère.'",
+          "rewards": {
+            "experience": 130,
+            "gold": 1,
+            "silver": 3,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Clé du Sanctuaire Interdit",
+                "type": "quest_item",
+                "rarity": "legendary",
+                "description": "Une clé ancienne qui ouvre le Sanctuaire dans la Forêt des Lamentations.",
+                "effect": "Permet d'accéder au cœur de la corruption et de raccourcir le chemin vers Malachar"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "enfant_sauve_parfait",
+              "cle_sanctuaire_obtenue",
+              "chemin_rapide_disponible",
+              "reputation_heroique"
+            ],
+            "corruption": {
+              "progression": "normale",
+              "daysRemaining": 21
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "choice_3_chercher_remede_seul",
+      "text": "Fuir et chercher un remède par toi-même",
+      "description": "Cette marque... tu ne peux pas risquer de contaminer les autres. Pars immédiatement vers la forêt, trouve la source, et arrête tout ça seul. C'est ta malédiction, ta responsabilité.",
+      "recommendedFor": "Rôdeur",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 15,
+      "rollStat": "sagesse",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan prend la décision difficile de partir seul. Il disparaît dans les ombres avant que Dame Elara ne puisse le rejoindre. Il entend son cri derrière lui : 'Jordan, attends ! Tu ne comprends pas !' Mais il est déjà parti. Utilisant ses talents de pisteur, il suit les traces d'énergie démoniaque vers la Forêt des Lamentations. La marque sur son bras pulse, comme un compas le guidant vers sa source. C'est dangereux, solitaire, mais au moins il ne met personne d'autre en danger. En chemin, il trouve un vieux campement abandonné avec un journal : 'Jour 15 : La marque me consume. Mais j'ai trouvé des herbes qui ralentissent l'effet. Si quelqu'un lit ceci : les fleurs argentées près de la cascade. Elles donnent quelques jours de plus.' Jordan a une piste de survie.",
+          "rewards": {
+            "experience": 70,
+            "gold": 0,
+            "silver": 0,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Journal du Maudit",
+                "type": "quest_item",
+                "rarity": "uncommon",
+                "description": "Journal d'un aventurier marqué par la même malédiction.",
+                "effect": "Indique l'emplacement de plantes qui ralentissent la corruption"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": -5,
+            "storyFlags": [
+              "chemin_solitaire",
+              "elara_inquiete",
+              "piste_herbes_argentees",
+              "entre_dans_foret_immediatement"
+            ],
+            "corruption": {
+              "progression": "normale mais non traitée",
+              "daysRemaining": 18
+            }
+          }
+        },
+        "failure": {
+          "narrative": "Jordan tente de fuir, mais la panique l'emporte sur la raison. Il court sans direction claire, la marque brûlant de plus en plus. Il trébuche dans les bois sombres, se perd. Quand il s'arrête enfin, épuisé et désorienté, il réalise qu'il s'est éloigné du village mais ne sait pas où aller. Pire : la corruption s'est accélérée dans son état de stress. Ses veines noires atteignent maintenant son cou. Seul, blessé, et avec moins de temps que jamais, Jordan doit trouver de l'aide rapidement ou accepter son destin.",
+          "consequences": {
+            "healthChange": -10,
+            "storyFlags": [
+              "perdu_dans_foret",
+              "corruption_critique",
+              "isole_et_vulnerable",
+              "temps_limite_extreme"
+            ],
+            "corruption": {
+              "progression": "fortement accélérée",
+              "daysRemaining": 10
+            }
+          }
+        },
+        "critical": {
+          "narrative": "Jordan fait le choix courageux et rationnel de partir seul, mais avec méthode. Il prend le temps de voler quelques provisions de l'auberge, trace une carte mentale, et laisse même un message pour Dame Elara : 'Je reviendrai. Avec la solution ou pas du tout.' Sa détermination est telle que la marque démoniaque semble réagir différemment - elle pulse, mais ne s'étend pas. Comme si sa volonté de fer créait une résistance naturelle. En entrant dans la Forêt des Lamentations, il trouve non seulement le campement avec le journal, mais aussi un ermite mystérieux qui l'observe. 'Ainsi, un autre marqué vient chercher sa rédemption,' dit le vieil homme. 'Je suis Aldric, ancien compagnon de ton frère Malachar. Je peux t'enseigner à contrôler la marque, à l'utiliser contre le démon. Mais le chemin sera douloureux.'",
+          "rewards": {
+            "experience": 140,
+            "gold": 0,
+            "silver": 0,
+            "copper": 0,
+            "items": [
+              {
+                "name": "Journal du Maudit",
+                "type": "quest_item",
+                "rarity": "uncommon",
+                "description": "Journal d'un aventurier marqué par la même malédiction.",
+                "effect": "Indique l'emplacement de plantes qui ralentissent la corruption"
+              }
+            ]
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "chemin_solitaire_maitrise",
+              "aldric_rencontre",
+              "possibilite_maitriser_corruption",
+              "entre_dans_foret_prepare",
+              "nouveau_mentor_disponible"
+            ],
+            "corruption": {
+              "progression": "contrôlée",
+              "daysRemaining": 25,
+              "specialNote": "Peut être transformée en atout avec entraînement"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "choice_4_accepter_corruption",
+      "text": "Accepter la marque et demander à Elara comment l'utiliser",
+      "description": "Si tu es déjà damné, pourquoi ne pas utiliser ce pouvoir contre son créateur ? Demander à Dame Elara si la corruption peut être retournée contre le démon.",
+      "recommendedFor": "Tous (Choix risqué)",
+      "requirements": {
+        "minLevel": 1
+      },
+      "difficulty": 16,
+      "rollStat": "intelligence",
+      "outcomes": {
+        "success": {
+          "narrative": "Jordan descend calmement vers Dame Elara, montrant son bras marqué. 'Si je suis déjà infecté, autant utiliser ça contre lui. Peux-tu m'apprendre à contrôler ce pouvoir ?' Dame Elara hésite, puis hoche la tête lentement. 'C'est dangereux... mais tu as raison. Combattre le feu par le feu.' Elle lui enseigne une technique de respiration qui lui permet de canaliser l'énergie de la marque. Jordan sent soudain un pouvoir sombre couler dans ses veines - ses sens s'aiguisent, sa force augmente. Mais il sent aussi la corruption murmurer dans son esprit. 'Utilise ce pouvoir avec parcimonie,' avertit Elara. 'Chaque fois que tu le fais, tu te rapproches de la transformation. Mais ça peut te sauver la vie.'",
+          "rewards": {
+            "experience": 80,
+            "gold": 0,
+            "silver": 0,
+            "copper": 0,
+            "items": []
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "pouvoir_corruption_debloque",
+              "path_chasseur_maudit_ouvert",
+              "risque_transformation_accru",
+              "elara_inquiete_mais_supportive"
+            ],
+            "corruption": {
+              "progression": "contrôlée mais dangereuse",
+              "daysRemaining": 21,
+              "specialAbility": "Rage Corrompue: +2 aux jets d'attaque, +1d6 dégâts nécrotiques, mais accélère la corruption"
+            }
+          }
+        },
+        "failure": {
+          "narrative": "Jordan tente de canaliser la marque, mais perd le contrôle. L'énergie démoniaque explose de son bras, repoussant Dame Elara et les créatures. Ses yeux brillent rouge pendant un instant. Quand il reprend conscience, il est à genoux, tremblant. Dame Elara le regarde avec peur et pitié. 'Jordan... tu as failli te transformer complètement. La corruption a progressé de manière alarmante. Je ne peux plus t'aider. Tu dois trouver la source et la détruire dans les prochains jours, ou tu seras perdu.'",
+          "consequences": {
+            "healthChange": -5,
+            "storyFlags": [
+              "tentative_controle_echec",
+              "corruption_explosive",
+              "transformation_partielle_temporaire",
+              "elara_effrayee",
+              "temps_critique"
+            ],
+            "corruption": {
+              "progression": "dangereusement accélérée",
+              "daysRemaining": 7
+            }
+          }
+        },
+        "critical": {
+          "narrative": "Jordan fait quelque chose d'extraordinaire : il ne combat pas la corruption, il l'embrasse tout en gardant le contrôle total de son esprit. La marque s'étend sur tout son bras, mais au lieu de le consumer, elle devient une arme. Ses yeux brillent d'une lueur rouge contrôlée. Dame Elara recule, stupéfaite. 'Par les anciens dieux... tu as créé une symbiose. La corruption ne te contrôle pas - TU la contrôles.' Jordan sent un pouvoir immense : il peut voir dans l'obscurité totale, sentir les énergies démoniaques à des kilomètres, et ses capacités physiques sont décuplées. Mais il sent aussi la présence du démon Vorgath dans son esprit, surpris et... intrigué. Une voix résonne : 'Fascinant. Un mortel qui utilise MA corruption. Tu es comme ton frère... mais plus fort. Viens me trouver, Jordan. Parlons.' Jordan a gagné du pouvoir, mais aussi l'attention du démon lui-même.",
+          "rewards": {
+            "experience": 200,
+            "gold": 0,
+            "silver": 0,
+            "copper": 0,
+            "items": []
+          },
+          "consequences": {
+            "healthChange": 0,
+            "storyFlags": [
+              "symbiose_corruption_reussie",
+              "chasseur_maudit_voie_unique",
+              "vorgath_conscient_jordan",
+              "pouvoirs_demoniaques_debloques",
+              "equilibre_precaire",
+              "interet_demon"
+            ],
+            "corruption": {
+              "progression": "symbiose - stable mais permanente",
+              "daysRemaining": "indéfini - transformation possible si perd contrôle",
+              "specialAbilities": [
+                "Vision Corrompue: Voir dans l'obscurité et détecter présences démoniaques",
+                "Frappe Maudite: Attaques infligent +2d6 dégâts nécrotiques",
+                "Résistance Démoniaque: Résistance aux dégâts nécrotiques et psychiques",
+                "Murmures de Vorgath: Peut communiquer avec le démon (dangereux)"
+              ],
+              "drawback": "Chaque utilisation intensive risque de faire perdre le contrôle. Jets de Sagesse DD 15 requis."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "atmosphere": {
+    "mood": "revelation_choc_personnel",
+    "lighting": "nuit_tombee_lueurs_rouges_omnipresentes",
+    "sounds": [
+      "Pulsations de la marque",
+      "Murmures démoniaques lointains",
+      "Cris de Dame Elara",
+      "Pleurs de l'enfant",
+      "Battements de cœur accélérés"
+    ],
+    "smells": [
+      "Chair brûlée (la marque)",
+      "Soufre plus intense",
+      "Ozone (énergie magique)"
+    ]
+  },
+  "gmNotes": {
+    "importantPoints": [
+      "CE choix définira le gameplay de Jordan pour le reste de l'aventure",
+      "Le choix 4 (accepter corruption) ouvre une voie unique mais risquée",
+      "Le choix 1 est la voie 'standard' avec Elara comme alliée",
+      "Le choix 3 est la voie solitaire du rôdeur",
+      "Tous les chemins mènent à la Forêt des Lamentations, mais avec différents atouts/handicaps"
+    ],
+    "nextEventHints": "Événement 3 sera l'entrée dans la Forêt des Lamentations. Le type d'événement dépendra du choix : combat (si seul), exploration (si avec Elara), ou rencontre (si symbiose avec corruption).",
+    "corruptionMechanic": "La corruption est maintenant un timer actif. Chaque événement consomme 1-3 jours de temps. Les joueurs doivent équilibrer exploration et urgence."
+  },
+  "generatedDate": "2025-10-16",
+  "active": true
+}
